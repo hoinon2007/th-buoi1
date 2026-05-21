@@ -1,0 +1,49 @@
+.img{
+    width: 20px;
+    height: auto; 
+	}
+table#bang1{
+	border:2px solid blue;
+}
+.container{
+    background: blue;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+#bang1{
+    width: 100%;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 20px;
+}
+
+th{
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+}
+
+ul, ol{
+	color:blue;
+    padding: 20px 40px;
+    margin-bottom: 20px;
+	border-bottom:2px solid green;
+}
+li{
+	padding: 10px;
+	border-bottom:2px solid green;
+}
+.hoten{
+	color:blue;
+	text-transform:uppercase;
+}
